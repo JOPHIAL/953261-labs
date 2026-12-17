@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** |Kyaw Su Yee Ywal|
+| **Nickname** | Jophial |
+| **Student ID** | 692115504 |
 | **Section** | 701 |
 
 ## How to run
@@ -34,6 +34,8 @@ _Order two items on your page and take a screenshot: save it as `screenshot.png`
 
 _Write 2–3 sentences in your own words: what is the difference between 400 and 404? Why are your orders gone after a restart?_
 
+
 ## AI-use statement
 
 _Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+Gemini for understanding the lecture and understanding the code 
