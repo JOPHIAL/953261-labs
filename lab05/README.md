@@ -41,3 +41,5 @@ we use partials because it is efficient for the changes we want to make to be ch
 ## AI-use statement
 
 _Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+
+I used gemini for checking errors and explanaing concepts. 
